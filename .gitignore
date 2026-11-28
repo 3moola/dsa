@@ -1,0 +1,15 @@
+# Ignore all files and directories by default
+*
+
+# Un-ignore directories so Git can traverse into subdirectories
+!*/
+
+# Allow tracking of .gitignore, C++ source/header files, and documentation
+!.gitignore
+!*.cpp
+!*.h
+!*.hpp
+!*.md
+
+# Explicitly ignore VS Code configuration directory
+.vscode/
